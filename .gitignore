@@ -237,6 +237,19 @@ ClientBin/
 *.dbproj.schemaview
 *.jfm
 *.pfx
+*.p12
+*.private.pem
+*.private.key
+id_rsa
+id_ed25519
+
+# Local environment files
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
 *.publishsettings
 orleans.codegen.cs
 
